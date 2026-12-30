@@ -1,45 +1,17 @@
-### Hi there, I'am Harsimran [website] 👋
+[![Harsimran Singh Barki](./banner.png)](https://harsimranbarki.github.io/)
 
-### I am a developer currently working as a freelancer!
+### Senior Software Engineer at Athos Commerce · Bengaluru, India
 
-- 🗼 Looking for awesome projects to work on
-- 💼 Software Developer @increasingly
-- 🥅 Goals: Get started with open source contribution
-- 🎧 Fun Fact: I love to create electronic sounds
+I’m Harsimran, a full-stack engineer working in e-commerce. I’ve built product bundling and recommendation tools for retailers including Samsung, Motorola and Avon.
 
-### Connect with me:
+Alongside my day job, I built [Athayog Living](https://athayogliving.com/) with Next.js and Firebase. Members can sign in and pay for yoga courses through Razorpay, while the team manages content in Prismic.
 
-<img  src='www.svg' height='12px'/> [website] <span style='margin-right:10px'> </span>
-<img  src='instagram.svg' height='12px'/> [instagram]
-<span style='margin-right:10px'> </span>
-<img  src='linkedin.svg' height='12px'/> [linkedin]
+### My stack
 
-### Language and Tools:
+- **Front end** · TypeScript, JavaScript, React, Next.js, TanStack, HTML, CSS
+- **Back end** · Ruby on Rails, Node.js, Go, PostgreSQL, Firebase
+- **Development and testing** · Docker, Vite, Jest, Vitest
 
-<img  src='html.svg' height='12px'/> HTML <span style='margin-right:10px'> </span>
-<img  src='css.svg' height='12px'/> CSS
-<span style='margin-right:10px'> </span>
-<img  src='javascript.svg' height='12px'/>JavaScript
-<span style='margin-right:10px'> </span>
-<img  src='structure.svg' height='12px'/> React
-<span style='margin-right:10px'> </span>
-<img  src='next.svg' height='12px'/> NextJS
-<span style='margin-right:10px'> </span>
-<img  src='nodejs.svg' height='12px'/> NodeJS
-<span style='margin-right:10px'> </span>
-<img  src='sql.png' height='12px'/> PostgreSQL
-<span style='margin-right:10px'> </span>
-<img  src='ruby.svg' height='12px'/> Ruby
-<span style='margin-right:10px'> </span>
-<img  src='rails.svg' height='12px'/> Rails
-<span style='margin-right:10px'> </span>
-<img  src='firebase.svg' height='12px'/> Firebase
-<span style='margin-right:10px'> </span>
-<img  src='razorpay.svg' height='12px'/> Razorpay
-<span style='margin-right:10px'> </span>
+Outside of work, I like making electronic sounds.
 
-[![Harsimran GitHub stats](https://github-readme-stats.vercel.app/api?username=HarsimranBarki&show_icons=true&theme=gruvbox)](https://github.com/anuraghazra/github-readme-stats)
-
-[instagram]: https://www.instagram.com/harsimransinghb
-[website]: https://www.harsimran.dev
-[linkedin]: https://www.linkedin.com/in/harsimran-singh-05384a175
+[**Portfolio ↗**](https://harsimranbarki.github.io/)　·　[LinkedIn ↗](https://www.linkedin.com/in/harsimran-singh-05384a175)　·　[Instagram ↗](https://www.instagram.com/harsimransinghb)
